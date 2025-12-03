@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.product h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.product p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.name {
+  font-size: 1.5em;
+  color: #222;
+}
+
+.id, .price, .description {
+  font-size: 1em;
+  color: #555;
+}
+
+
+/*# sourceMappingURL=/style.e308ff8e.css.map */
